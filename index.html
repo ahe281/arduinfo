@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArduInfo - Ultimate Arduino Info</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #111; color: #eee; margin:0; padding:0;}
+  header { background: #ff3c3c; padding: 20px; text-align:center; font-size: 2em; font-weight:bold;}
+  input[type=text] { width: 90%; padding:10px; margin:10px auto; display:block; font-size:1em; border-radius:5px; border:none;}
+  .category { padding:10px; border-bottom: 1px solid #333; margin-bottom:10px;}
+  .category h2 { border-bottom: 1px solid #555; padding-bottom:5px;}
+  .item { margin-left:20px; padding:5px; border-bottom: 1px dashed #444;}
+  .item h3 { margin:0; color:#ffae00;}
+  .item p { margin:2px 0 5px 0; font-size:0.9em; color:#ccc;}
+</style>
+</head>
+<body>
+<header>ArduInfo</header>
+<input type="text" id="searchBox" placeholder="Search anything...">
+
+<div id="content">
+
+<!-- Boards -->
+<div class="category" data-category="Boards">
+<h2>Boards</h2>
+<div class="item" data-name="Arduino Uno R3">
+  <h3>Arduino Uno R3</h3>
+  <p>Voltage: 5V | Digital Pins: 14 | Analog Pins: 6 | ATmega328P</p>
+</div>
+<div class="item" data-name="Arduino Uno R4 WiFi">
+  <h3>Arduino Uno R4 WiFi</h3>
+  <p>Voltage: 5V | WiFi enabled | Renesas RA4M1</p>
+</div>
+<div class="item" data-name="Arduino Mega 2560">
+  <h3>Arduino Mega 2560</h3>
+  <p>Voltage: 5V | Digital Pins: 54 | Analog Pins: 16 | ATmega2560</p>
+</div>
+<div class="item" data-name="Arduino Nano">
+  <h3>Arduino Nano</h3>
+  <p>Voltage: 5V | Small form factor | ATmega328P</p>
+</div>
+<div class="item" data-name="Arduino Micro">
+  <h3>Arduino Micro</h3>
+  <p>Voltage: 5V | 20 Digital Pins | ATmega32U4</p>
+</div>
+<div class="item" data-name="Arduino Leonardo">
+  <h3>Arduino Leonardo</h3>
+  <p>Voltage: 5V | USB HID capable | ATmega32U4</p>
+</div>
+<div class="item" data-name="Arduino Due">
+  <h3>Arduino Due</h3>
+  <p>Voltage: 3.3V | 54 Digital Pins | ARM Cortex-M3</p>
+</div>
+<div class="item" data-name="Arduino MKR1000">
+  <h3>Arduino MKR1000</h3>
+  <p>Voltage: 3.3V | WiFi + Crypto | SAMD21</p>
+</div>
+<div class="item" data-name="Arduino Pro Mini">
+  <h3>Arduino Pro Mini</h3>
+  <p>Voltage: 3.3V or 5V | Tiny | ATmega328P</p>
+</div>
+<div class="item" data-name="ESP32 Dev Board">
+  <h3>ESP32 Dev Board</h3>
+  <p>Voltage: 3.3V | WiFi + Bluetooth | Dual-core CPU</p>
+</div>
+<div class="item" data-name="Raspberry Pi Pico">
+  <h3>Raspberry Pi Pico</h3>
+  <p>Voltage: 3.3V | RP2040 | MicroPython compatible</p>
+</div>
+</div>
+
+<!-- Sensors -->
+<div class="category" data-category="Sensors">
+<h2>Sensors</h2>
+<div class="item" data-name="DHT11">
+  <h3>DHT11</h3>
+  <p>Temperature & Humidity sensor | 3.3-5V | Digital output</p>
+</div>
+<div class="item" data-name="DHT22">
+  <h3>DHT22</h3>
+  <p>Temperature & Humidity | 3.3-5V | More accurate than DHT11</p>
+</div>
+<div class="item" data-name="BME280">
+  <h3>BME280</h3>
+  <p>Temp, Pressure, Humidity | I2C/SPI | 3.3-5V</p>
+</div>
+<div class="item" data-name="BMP280">
+  <h3>BMP280</h3>
+  <p>Pressure & Temp | I2C/SPI | 3.3-5V</p>
+</div>
+<div class="item" data-name="DS18B20">
+  <h3>DS18B20</h3>
+  <p>1-Wire temperature sensor | 3-5V</p>
+</div>
+<div class="item" data-name="LM35">
+  <h3>LM35</h3>
+  <p>Analog temperature sensor | 0-100°C | 4-30V</p>
+</div>
+<div class="item" data-name="HC-SR04">
+  <h3>HC-SR04</h3>
+  <p>Ultrasonic distance sensor | 5V | Digital Trigger/Echo</p>
+</div>
+<div class="item" data-name="MQ2">
+  <h3>MQ2 Gas Sensor</h3>
+  <p>Detects LPG, Smoke, Methane | Analog/Digital | 5V</p>
+</div>
+<div class="item" data-name="MQ135">
+  <h3>MQ135 Gas Sensor</h3>
+  <p>Air quality | Analog/Digital | 5V</p>
+</div>
+<div class="item" data-name="MPU6050">
+  <h3>MPU6050</h3>
+  <p>Accelerometer + Gyroscope | I2C | 3.3-5V</p>
+</div>
+<div class="item" data-name="ADXL345">
+  <h3>ADXL345</h3>
+  <p>3-axis accelerometer | I2C/SPI | 3-5V</p>
+</div>
+<div class="item" data-name="TCS34725">
+  <h3>TCS34725</h3>
+  <p>Color sensor | I2C | 3.3-5V</p>
+</div>
+<div class="item" data-name="IR Obstacle Sensor">
+  <h3>IR Obstacle Sensor</h3>
+  <p>Digital output | Detect obstacles | 3-5V</p>
+</div>
+<div class="item" data-name="PIR Motion Sensor">
+  <h3>PIR Motion Sensor</h3>
+  <p>Detects motion | 3.3-5V | Digital output</p>
+</div>
+</div>
+
+<!-- Motors -->
+<div class="category" data-category="Motors">
+<h2>Motors</h2>
+<div class="item" data-name="SG90">
+  <h3>SG90</h3>
+  <p>Micro servo | 5V | ~1.6kg·cm torque | 180° max</p>
+</div>
+<div class="item" data-name="MG90S">
+  <h3>MG90S</h3>
+  <p>Metal gear micro servo | 5V | 2kg·cm torque | 180° max</p>
+</div>
+<div class="item" data-name="MG996R">
+  <h3>MG996R</h3>
+  <p>Servo | 4.8-7.2V | 9kg·cm torque | Metal gears</p>
+</div>
+<div class="item" data-name="28BYJ-48">
+  <h3>28BYJ-48</h3>
+  <p>Stepper motor | 5V | 64 steps | 1/64 gear reduction</p>
+</div>
+<div class="item" data-name="NEMA17">
+  <h3>NEMA17</h3>
+  <p>Stepper motor | 12V | Bipolar | 1.8° step angle</p>
+</div>
+<div class="item" data-name="DC Motor 130">
+  <h3>DC Motor 130</h3>
+  <p>Simple brushed motor | 3-6V</p>
+</div>
+<div class="item" data-name="Vibrating Motor">
+  <h3>Vibrating Motor</h3>
+  <p>3-5V | Simple vibration | Haptic feedback</p>
+</div>
+<div class="item" data-name="Continuous Servo">
+  <h3>Continuous Rotation Servo</h3>
+  <p>5V | Rotates 360° | Good for wheels</p>
+</div>
+</div>
+
+<!-- Shields -->
+<div class="category" data-category="Shields">
+<h2>Shields</h2>
+<div class="item" data-name="Motor Shield">
+  <h3>Motor Shield</h3>
+  <p>Control multiple DC motors/servos | Compatible with Uno/Mega</p>
+</div>
+<div class="item" data-name="Ethernet Shield">
+  <h3>Ethernet Shield</h3>
+  <p>Connect Arduino to network | SPI interface</p>
+</div>
+<div class="item" data-name="Sensor Shield">
+  <h3>Sensor Shield</h3>
+  <p>Quick connect for sensors | Compatible with multiple boards</p>
+</div>
+<div class="item" data-name="Proto Shield">
+  <h3>Proto Shield</h3>
+  <p>For custom circuits | Compatible with Uno</p>
+</div>
+<div class="item" data-name="WiFi Shield">
+  <h3>WiFi Shield</h3>
+  <p>Arduino WiFi connectivity | 3.3V/5V</p>
+</div>
+</div>
+
+<!-- Communication -->
+<div class="category" data-category="Communication">
+<h2>Communication Modules</h2>
+<div class="item" data-name="HC-05">
+  <h3>HC-05</h3>
+  <p>Bluetooth module | 3.3-5V | Serial communication</p>
+</div>
+<div class="item" data-name="HC-06">
+  <h3>HC-06</h3>
+  <p>Bluetooth slave | 3.3-5V | Serial</p>
+</div>
+<div class="item" data-name="ESP8266">
+  <h3>ESP8266</h3>
+  <p>WiFi module | 3.3V | UART/AT commands</p>
+</div>
+<div class="item" data-name="ESP32">
+  <h3>ESP32</h3>
+  <p>WiFi + Bluetooth | Dual-core | 3.3V</p>
+</div>
+<div class="item" data-name="NRF24L01">
+  <h3>NRF24L01</h3>
+  <p>2.4GHz wireless | SPI | Low power</p>
+</div>
+<div class="item" data-name="LoRa SX1278">
+  <h3>LoRa SX1278</h3>
+  <p>Long-range communication | SPI | 3.3V</p>
+</div>
+<div class="item" data-name="SIM800">
+  <h3>SIM800 GSM Module</h3>
+  <p>2G GSM/GPRS | Serial | 3.7-4.2V</p>
+</div>
+</div>
+
+<!-- Power -->
+<div class="category" data-category="Power">
+<h2>Power Modules</h2>
+<div class="item" data-name="TP4056">
+  <h3>TP4056</h3>
+  <p>Li-ion battery charger | 1A max | Micro-USB input</p>
+</div>
+<div class="item" data-name="Buck Converter">
+  <h3>Buck Converter</h3>
+  <p>Step-down voltage regulator | Adjustable 3-35V output</p>
+</div>
+<div class="item" data-name="Boost Converter">
+  <h3>Boost Converter</h3>
+  <p>Step-up voltage regulator | Adjustable output</p>
+</div>
+<div class="item" data-name="Battery Shield">
+  <h3>Battery Shield</h3>
+  <p>Rechargeable Li-ion battery support | 5V output</p>
+</div>
+<div class="item" data-name="Solar Charger">
+  <h3>Solar Charger Module</h3>
+  <p>Charge batteries from solar panels | 3.7-12V input</p>
+</div>
+</div>
+
+</div>
+
+<script>
+const searchBox = document.getElementById("searchBox");
+searchBox.addEventListener("input", () => {
+  const query = searchBox.value.toLowerCase();
+  const items = document.querySelectorAll(".item");
+  items.forEach(item => {
+    const name = item.getAttribute("data-name").toLowerCase();
+    if(name.includes(query)) item.style.display = "block";
+    else item.style.display = "none";
+  });
+});
+</script>
+</body>
+</html>
